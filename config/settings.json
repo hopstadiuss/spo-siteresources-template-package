@@ -1,0 +1,13 @@
+{
+  "assets": {
+    "targetLibrary": "SiteAssets",
+    "files": [
+      "logo.png",
+      "banner.jpg"
+    ]
+  },
+  "page": {
+    "pageName": "Home.aspx",
+    "setAsStartPage": true
+  }
+}
